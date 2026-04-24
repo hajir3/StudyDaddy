@@ -1,0 +1,17 @@
+course_name: ""
+language: en
+
+cheatsheet:
+  pages: 2
+  orientation: landscape
+  layout: columns
+  columns: 3
+  include: []
+
+practice:
+  mock_exam: true
+  drills_per_topic: 5
+
+models:
+  heavy: opus-4-7
+  light: sonnet-4-6
